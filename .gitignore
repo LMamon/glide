@@ -1,0 +1,7 @@
+__pycache__/
+codegen*/
+.vscode/
+.venv/
+glide_demo0.mp4
+glide_demo1.mp4
+.DS_Store
