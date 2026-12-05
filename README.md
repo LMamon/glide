@@ -2,7 +2,9 @@
 
 Nonlinear Model Predictive Control (NMPC) for 3D quadrotor trajectory tracking using CasADi and acados-generated C solvers. 
 
-[Flight Demonstration](glide_demo.mp4)
+[Flight Demo0](glide_demo.mp4)
+
+[![Flight Demo](https://img.youtube.com/vi/2wjCpmeJPcc/maxresdefault.jpg)](https://youtu.be/2wjCpmeJPcc)
 
 under research/experimentation
 
